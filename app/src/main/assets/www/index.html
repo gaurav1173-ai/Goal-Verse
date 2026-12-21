@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F7FB">
+  <title>GOAL VERSE — Aurora Glass Edition</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800&family=Grand+Hotel&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- INSTAGRAM-STYLE AURORA SPLASH SCREEN -->
+  <div id="gvSplash" class="gv-splash" role="status" aria-label="Loading Goal Verse">
+    <div class="gv-splash-center">
+      <div class="gv-splash-logo">
+        <svg viewBox="0 0 512 512" width="96" height="96" aria-hidden="true">
+          <defs>
+            <linearGradient id="sp11bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#A7F3D0"/>
+              <stop offset="50%" stop-color="#DBEAFE"/>
+              <stop offset="100%" stop-color="#E9D5FF"/>
+            </linearGradient>
+            <linearGradient id="sp11boot" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#059669"/>
+              <stop offset="100%" stop-color="#064E3B"/>
+            </linearGradient>
+            <linearGradient id="sp11gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FDE68A"/>
+              <stop offset="100%" stop-color="#B48318"/>
+            </linearGradient>
+          </defs>
+          <rect width="512" height="512" rx="128" fill="url(#sp11bg)"/>
+          <rect x="46" y="46" width="420" height="420" rx="102" fill="rgba(255,255,255,0.75)" stroke="rgba(255,255,255,0.95)" stroke-width="8"/>
+          <path d="M128 308 C140 245, 178 214, 212 206 L246 244 C284 252, 344 256, 386 286 C398 296, 396 322, 372 326 L142 326 C128 326, 124 318, 128 308 Z" fill="url(#sp11boot)"/>
+          <path d="M142 326 L372 326 L366 346 L146 346 Z" fill="url(#sp11gold)"/>
+          <rect x="164" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+          <rect x="214" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+          <rect x="292" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+          <rect x="336" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+          <path d="M226 244 L268 254 M246 260 L292 270" stroke="#FDE68A" stroke-width="10" stroke-linecap="round"/>
+          <path d="M352 132 L364 164 L396 176 L364 188 L352 220 L340 188 L308 176 L340 164 Z" fill="url(#sp11gold)"/>
+          <circle cx="294" cy="144" r="11" fill="#10B981"/>
+        </svg>
+      </div>
+      <div class="gv-splash-name">Goal Verse</div>
+    </div>
+    <div class="gv-splash-bottom" aria-hidden="true">
+      <div class="gv-dots">
+        <span class="gv-dot d1"></span>
+        <span class="gv-dot d2"></span>
+        <span class="gv-dot d3"></span>
+        <span class="gv-dot d4"></span>
+      </div>
+    </div>
+  </div>
+  <header class="topbar ig-topbar">
+    <div class="topbar-inner ig-topbar-inner">
+      <div class="ig-left">
+        <span class="brand-logo-11" aria-label="Goal Verse Icon">
+          <svg viewBox="0 0 512 512" width="38" height="38" aria-hidden="true">
+            <defs>
+              <linearGradient id="gv11bg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#A7F3D0"/>
+                <stop offset="50%" stop-color="#DBEAFE"/>
+                <stop offset="100%" stop-color="#E9D5FF"/>
+              </linearGradient>
+              <linearGradient id="gv11boot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#059669"/>
+                <stop offset="100%" stop-color="#064E3B"/>
+              </linearGradient>
+              <linearGradient id="gv11gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#FDE68A"/>
+                <stop offset="100%" stop-color="#B48318"/>
+              </linearGradient>
+            </defs>
+            <rect width="512" height="512" rx="128" fill="url(#gv11bg)"/>
+            <rect x="46" y="46" width="420" height="420" rx="102" fill="rgba(255,255,255,0.72)" stroke="rgba(255,255,255,0.92)" stroke-width="8"/>
+            <path d="M128 308 C140 245, 178 214, 212 206 L246 244 C284 252, 344 256, 386 286 C398 296, 396 322, 372 326 L142 326 C128 326, 124 318, 128 308 Z" fill="url(#gv11boot)"/>
+            <path d="M142 326 L372 326 L366 346 L146 346 Z" fill="url(#gv11gold)"/>
+            <rect x="164" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+            <rect x="214" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+            <rect x="292" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+            <rect x="336" y="346" width="16" height="20" rx="5" fill="#0F172A"/>
+            <path d="M226 244 L268 254 M246 260 L292 270" stroke="#FDE68A" stroke-width="10" stroke-linecap="round"/>
+            <path d="M352 132 L364 164 L396 176 L364 188 L352 220 L340 188 L308 176 L340 164 Z" fill="url(#gv11gold)"/>
+            <circle cx="294" cy="144" r="11" fill="#10B981"/>
+          </svg>
+        </span>
+      </div>
+      <div class="ig-center">
+        <h1 class="ig-wordmark">Goal Verse</h1>
+      </div>
+      <div class="ig-right" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- ==================== TAB 1: HOME (5 CLEAN GATEWAY FEATURES) ==================== -->
+    <section class="view active" id="view-stats" data-view="stats">
+      <div class="pos-wrap">
+        <div class="pos" id="pos" role="group" aria-label="Position"></div>
+      </div>
+
+      <!-- FEATURE 1: HERO PROFILE + SEASON STATS + XP -->
+      <div class="glass-card hero-glass">
+        <div id="prof"></div>
+        <section class="board" id="board" aria-label="Season totals"></section>
+        <section class="mini" id="mini"></section>
+        <div class="xp-strip" id="xpStrip"></div>
+        <span id="heroWin" class="hidden">0%</span>
+      </div>
+
+      <!-- FEATURE 2: STREAK & LATEST MATCH GATEWAY -> LOG TAB -->
+      <div class="glass-card gate-card" data-go-tab="log" role="button" tabindex="0">
+        <div class="gate-head">
+          <span class="gate-tag"><svg class="g-ico ico-coral" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.6 3.2c.6 3.1-2.2 4.9-2.2 7.6 0 1.3.9 2.2 2 2.2 1.5 0 2.3-1.4 2.1-3.1 2.5 1.5 4.1 4.1 4.1 6.7a6.6 6.6 0 0 1-13.2 0c0-4.2 3.1-7.4 7.2-13.4z" fill="currentColor" fill-opacity="0.18"/></svg><span>Streak &amp; Latest Match</span></span>
+          <span class="gate-cta">+ Log &amp; Posters →</span>
+        </div>
+        <div class="gate-title" id="gwLastMatch">No matches logged yet</div>
+        <div class="strk" id="strk"></div>
+      </div>
+
+      <!-- FEATURE 3: READINESS & TRAINING GATEWAY -> TRAIN TAB -->
+      <div class="glass-card gate-card" data-go-tab="train" role="button" tabindex="0">
+        <div class="gate-head">
+          <span class="gate-tag"><svg class="g-ico ico-sky" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.5" fill="currentColor" fill-opacity="0.12"/><path d="M6.5 13h2.6l1.8-4.2 2.4 6.6 1.7-2.4h2.5"/></svg><span>Readiness, Radar &amp; Drills</span></span>
+          <span class="gate-cta">Open Train →</span>
+        </div>
+        <div class="gate-main">
+          <div>
+            <div class="gate-title emerald-txt" id="gwReady">Log recovery check-in</div>
+            <div class="gate-sub" id="gwDrills">Skill Radar · Monthly Targets · Juggling &amp; Sprint PBs</div>
+          </div>
+          <span class="gate-ico g-ico-pill pill-emerald"><svg class="g-ico ico-emerald" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 2.8L5.4 13.1h5.8l-.8 8.1 8.2-10.3h-5.8l.4-8.1z" fill="currentColor" fill-opacity="0.18"/></svg></span>
+        </div>
+      </div>
+
+      <!-- FEATURE 4: PLAYER ID CARD & QUESTS GATEWAY -> CARD TAB -->
+      <div class="glass-card gate-card" data-go-tab="card" role="button" tabindex="0">
+        <div class="gate-head">
+          <span class="gate-tag"><svg class="g-ico ico-gold" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="4.8" width="17.6" height="14.4" rx="4" fill="currentColor" fill-opacity="0.16"/><circle cx="9.2" cy="11.2" r="2.1" fill="none"/><path d="M13.8 10h3.6M13.8 13.6h2.6M6.8 16c.8-1.3 4-1.3 4.8 0"/></svg><span>Player ID Card &amp; Badges</span></span>
+          <span class="gate-cta">Open Card →</span>
+        </div>
+        <div class="gate-main">
+          <div>
+            <div class="gate-title" id="gwTarget">Customize FIFA-Style ID Card</div>
+            <div class="gate-sub" id="gwQuestSub">Upload Photo · 4 Card Themes · HD PNG &amp; Player Titles</div>
+          </div>
+          <span class="gate-ico g-ico-pill pill-violet"><svg class="g-ico ico-violet" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.2 3v5.4c0 4.6-3.1 8.2-7.2 9.6-4.1-1.4-7.2-5-7.2-9.6V6L12 3z" fill="currentColor" fill-opacity="0.16"/><path d="M9.5 12.1l1.8 1.8 3.4-3.6"/></svg></span>
+        </div>
+      </div>
+
+      <!-- FEATURE 5: AI COACH + ROOMS DUAL GATEWAY -->
+      <div class="dual-gates">
+        <div class="glass-card gate-card" data-go-tab="coach" role="button" tabindex="0">
+          <div class="gate-head">
+            <span class="gate-tag"><svg class="g-ico ico-violet" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c.6 4.7 4.1 8.2 8.8 8.8-4.7.6-8.2 4.1-8.8 8.8-.6-4.7-4.1-8.2-8.8-8.8 4.7-.6 8.2-4.1 8.8-8.8z" fill="currentColor" fill-opacity="0.18"/></svg><span>AI Coach</span></span>
+            <span class="gate-cta">Ask →</span>
+          </div>
+          <div class="gate-title sm-title" id="gwCoachTip">Get personalized match tips</div>
+          <div class="gate-sub">Offline Smart Coach</div>
+        </div>
+        <div class="glass-card gate-card" data-go-tab="rooms" role="button" tabindex="0">
+          <div class="gate-head">
+            <span class="gate-tag"><svg class="g-ico ico-rose" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.5h9v5.2a4.5 4.5 0 0 1-9 0V4.5z" fill="currentColor" fill-opacity="0.18"/><path d="M7.5 6.5H4.8a2.5 2.5 0 0 0 2.7 4.4M16.5 6.5h2.7a2.5 2.5 0 0 1-2.7 4.4M12 14.2v4.3M8.8 18.5h6.4"/></svg><span>Rooms</span></span>
+            <span class="gate-cta">Rank →</span>
+          </div>
+          <div class="gate-title sm-title" id="gwRoomRank">Join GLOBAL Room</div>
+          <div class="gate-sub">Compare GV1 friend codes</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: LOG MATCH, POSTERS, H2H & HISTORY ==================== -->
+    <section class="view" id="view-log" data-view="log">
+      <!-- ADD / EDIT MATCH -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2 id="fh">Add match</h2>
+          <button type="button" class="ghost-btn hidden" id="cancelEditBtn">Cancel edit</button>
+        </div>
+        <form id="f">
+          <input type="hidden" id="editId" value="">
+          <label class="full">Opponent
+            <input id="opp" required maxlength="40" placeholder="e.g. Sunday XI">
+          </label>
+          <label>Date
+            <input id="date" type="date" required>
+          </label>
+          <label>Result
+            <select id="res">
+              <option value="W">Win</option>
+              <option value="D">Draw</option>
+              <option value="L">Loss</option>
+            </select>
+          </label>
+          <div id="pf" class="pf-grid"></div>
+          <label>Minutes played
+            <input id="min" type="number" min="1" max="130" value="90" inputmode="numeric">
+          </label>
+          <label>Match Energy (1-5)
+            <select id="energy">
+              <option value="5">5 — Peak</option>
+              <option value="4" selected>4 — Good</option>
+              <option value="3">3 — Normal</option>
+              <option value="2">2 — Tired</option>
+              <option value="1">1 — Exhausted</option>
+            </select>
+          </label>
+          <label class="full">Quick note (optional)
+            <input id="note" maxlength="60" placeholder="e.g. Free kick goal / MOTM">
+          </label>
+          <button class="add" id="submitBtn" type="submit">Add match</button>
+        </form>
+      </div>
+
+      <!-- MATCH LOG WITH 9:16 POSTER EXPORT -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Match log</h2>
+          <span class="pill" id="logCount">0 matches</span>
+        </div>
+        <p class="sub">Har match ke aage 🖼️ dabakar 9:16 Matchday Poster (Status/Story PNG) download kar sakte ho.</p>
+        <div class="log-controls">
+          <input id="logSearch" type="search" placeholder="Search opponent or note..." aria-label="Search opponent">
+          <div class="filter-pills" id="logFilters" role="group" aria-label="Filter by result">
+            <button type="button" data-f="ALL" aria-pressed="true">All</button>
+            <button type="button" data-f="W" aria-pressed="false">W</button>
+            <button type="button" data-f="D" aria-pressed="false">D</button>
+            <button type="button" data-f="L" aria-pressed="false">L</button>
+          </div>
+        </div>
+        <div id="list"></div>
+      </div>
+
+      <!-- HEAD-TO-HEAD OPPONENT HISTORY -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Head-to-Head (H2H)</h2>
+          <span class="pill" id="h2hCount">0 teams</span>
+        </div>
+        <p class="sub">Kisi bhi opponent par tap karke uske khilaf apna record dekho.</p>
+        <div class="chips" id="h2hChips"></div>
+        <div id="h2hDetail"></div>
+      </div>
+
+      <!-- MONTHLY & YEARLY STATS -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Monthly &amp; yearly stats</h2>
+          <div class="tabs">
+            <button type="button" class="pcancel" id="tm" aria-pressed="true">Monthly</button>
+            <button type="button" class="pcancel" id="ty" aria-pressed="false">Yearly</button>
+          </div>
+        </div>
+        <div class="tw" id="tbl"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: TRAIN, RADAR, TARGETS, FORM, RECOVERY & QUESTS ==================== -->
+    <section class="view" id="view-train" data-view="train">
+      <!-- 6-AXIS SKILL RADAR -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>6-Axis Skill Radar</h2>
+          <span class="pill" id="ovrPill">OVR --</span>
+        </div>
+        <div id="radarWrap" class="radar-wrap"></div>
+      </div>
+
+      <!-- MONTHLY TARGETS -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Monthly Targets</h2>
+          <button type="button" class="ghost-btn sm-btn" id="editTargetsBtn">Edit targets</button>
+        </div>
+        <div id="targetsView"></div>
+        <form id="targetsForm" class="hidden mt-sm">
+          <label>Matches target<input id="tgMatches" type="number" min="1" max="50" value="6"></label>
+          <label id="tgMainLabel">Goals target<input id="tgMain" type="number" min="1" max="100" value="5"></label>
+          <label class="full">Target Avg Rating (1-10)<input id="tgRating" type="number" min="5" max="10" step="0.1" value="7.5"></label>
+          <div class="full row-gap">
+            <button type="submit" class="psave sm">Save targets</button>
+            <button type="button" class="pcancel" id="cancelTargetsBtn">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- FORM TREND -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Form Trend (Last 10)</h2>
+          <span class="pill" id="avgPill">Avg ⭐0.0</span>
+        </div>
+        <div id="chartWrap" class="chart-wrap"></div>
+      </div>
+
+      <!-- WEEKLY QUESTS -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Weekly Quests 🎯</h2>
+          <span class="pill" id="questXpPill">+0 Quest XP</span>
+        </div>
+        <p class="sub">Missions complete karo aur bonus XP claim karo (leaderboard me bhi add hoga).</p>
+        <div id="questsList"></div>
+      </div>
+
+      <!-- FITNESS & RECOVERY TRACKER -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Fitness &amp; Recovery 💚</h2>
+          <span class="pill" id="readyPill">Readiness --</span>
+        </div>
+        <div id="recoveryStatus" class="rec-banner"></div>
+        <form id="recForm" class="mt-sm">
+          <label>Energy (1-5)
+            <select id="recEnergy">
+              <option value="5">5 — Super Fresh</option>
+              <option value="4" selected>4 — Good</option>
+              <option value="3">3 — Average</option>
+              <option value="2">2 — Tired</option>
+              <option value="1">1 — Drained</option>
+            </select>
+          </label>
+          <label>Sleep (hrs)
+            <input id="recSleep" type="number" min="2" max="14" step="0.5" value="7.5">
+          </label>
+          <label class="full">Body / Soreness status
+            <select id="recSore">
+              <option value="Fresh">Fresh — No pain</option>
+              <option value="Mild Soreness">Mild Soreness (normal)</option>
+              <option value="Fatigued">Fatigued — Heavy legs</option>
+              <option value="Minor Niggle">Minor Niggle / Injury</option>
+            </select>
+          </label>
+          <label class="full">Recovery note (optional)
+            <input id="recNote" maxlength="60" placeholder="e.g. Left hamstring tight, stretched 15m">
+          </label>
+          <button type="submit" class="add">Log Recovery Check-in</button>
+        </form>
+        <div id="recList" class="mt-sm"></div>
+      </div>
+
+      <!-- TRAINING & DRILL LOG -->
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Training &amp; Drills 🏋️</h2>
+          <span class="pill" id="trainCountPill">0 sessions</span>
+        </div>
+        <div class="pb-grid" id="pbGrid"></div>
+        <form id="drillForm" class="mt-sm">
+          <label>Drill Type
+            <select id="drType">
+              <option value="Juggling">Juggling</option>
+              <option value="Finishing">Finishing / Shooting</option>
+              <option value="Passing">Passing &amp; First Touch</option>
+              <option value="Sprint">Sprint &amp; Agility</option>
+              <option value="Defending">1v1 Defending</option>
+              <option value="Goalkeeping">GK Reflex &amp; Diving</option>
+            </select>
+          </label>
+          <label>Duration (min)
+            <input id="drMin" type="number" min="5" max="240" value="30" inputmode="numeric">
+          </label>
+          <label>Juggles (optional)
+            <input id="drJug" type="number" min="0" max="5000" value="0" inputmode="numeric">
+          </label>
+          <label>30m Sprint sec (opt)
+            <input id="drSpr" type="number" min="3" max="15" step="0.01" placeholder="e.g. 4.35">
+          </label>
+          <label class="full">Drill note
+            <input id="drNote" maxlength="60" placeholder="e.g. Weak foot volleys x40">
+          </label>
+          <button type="submit" class="add">Save Training Session</button>
+        </form>
+        <div id="drillList" class="mt-sm"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: CUSTOM FIFA ID CARD, TITLES & BADGES ==================== -->
+    <section class="view" id="view-card" data-view="card">
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Football ID card</h2>
+          <button type="button" class="psave sm" id="dlCardBtn">Download PNG</button>
+        </div>
+        <div class="card-tools">
+          <label class="photo-upload-btn">
+            📷 Upload Player Photo
+            <input type="file" id="photoInput" accept="image/*" hidden>
+          </label>
+          <button type="button" class="pcancel hidden" id="removePhotoBtn">Remove photo</button>
+        </div>
+        <div class="theme-picker" id="cardThemePicker" role="group" aria-label="ID Card Theme"></div>
+        <div id="idc"></div>
+        <p class="sub mt-sm">Apna photo aur card theme chuno, phir HD PNG download karo.</p>
+      </div>
+
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Player Titles 👑</h2>
+          <span class="pill" id="titleEquippedPill">Rookie</span>
+        </div>
+        <p class="sub">Unlocked title par tap karke apne profile &amp; ID Card par lagao.</p>
+        <div class="chips" id="titlesList"></div>
+      </div>
+
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Badges 🏅</h2>
+          <span class="pill" id="badgeCount">0 / 12</span>
+        </div>
+        <div class="bdg" id="bdg"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: AI COACH ==================== -->
+    <section class="view" id="view-coach" data-view="coach">
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>AI Coach 🤖</h2>
+          <span class="pill" id="coachModePill">Offline Smart Coach</span>
+        </div>
+        <p class="sub">Tumhare match stats, training aur fitness recovery ko dekhkar personalized advice deta hai. Offline &amp; APK me 100% chalta hai.</p>
+        <div class="chips" id="cchips">
+          <button type="button" class="pcancel" data-q="Meri recent performance analyze kar aur strengths aur weaknesses bata.">Analyze me</button>
+          <button type="button" class="pcancel" data-q="Meri fitness aur recovery status dekh ke bata aaj train karun ya rest?">Recovery check</button>
+          <button type="button" class="pcancel" data-q="Meri position ke hisab se ek 1 hafte ka training plan bana.">Training plan</button>
+          <button type="button" class="pcancel" data-q="Agle match me mujhe kya improve karna chahiye?">Next match tips</button>
+          <button type="button" class="pcancel" data-q="Mera OVR rating kaise badhaun?">Boost rating</button>
+          <button type="button" class="pcancel" id="cclr">Clear chat</button>
+        </div>
+        <div id="chat" class="chat-box"></div>
+        <div class="rbox">
+          <input id="cq" maxlength="300" placeholder="Coach se kuch bhi pooch..." aria-label="Ask coach">
+          <button type="button" class="psave" id="cs">Ask</button>
+        </div>
+        <p class="sub mt-sm" id="cerr"></p>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6: ROOMS & LEADERBOARD ==================== -->
+    <section class="view" id="view-rooms" data-view="rooms">
+      <div class="card-panel">
+        <div class="panel-head">
+          <h2>Room Leaderboard 🌍</h2>
+          <span class="pill" id="roomPill">No room</span>
+        </div>
+        <p class="sub">Custom room join karo, ya apna Player Code copy karke dosto ko bhejo aur unka code add karke ranking compare karo.</p>
+        <div class="rbox">
+          <input id="rc" maxlength="12" placeholder="Room code, e.g. GV2026" autocapitalize="characters" aria-label="Room code">
+          <button type="button" class="psave" id="rj">Join room</button>
+        </div>
+        <div class="lact">
+          <button type="button" class="pcancel" id="rn2">New code</button>
+          <button type="button" class="pcancel" id="rg">Global room</button>
+          <button type="button" class="pcancel" id="rl">Leave room</button>
+        </div>
+        <div class="friend-sync">
+          <div class="sync-row">
+            <button type="button" class="psave sm" id="copyCodeBtn">Copy my stat code</button>
+            <span class="sub m0" id="myXpHint"></span>
+          </div>
+          <div class="rbox mt-sm">
+            <input id="friendCodeInput" placeholder="Dost ka GV1-... code paste karo" aria-label="Friend stat code">
+            <button type="button" class="pcancel" id="addFriendBtn">Add friend</button>
+          </div>
+        </div>
+        <div id="lb"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 7: SETTINGS & PROFILE ==================== -->
+    <section class="view" id="view-settings" data-view="settings">
+      <!-- 1. PLAYER PROFILE & SUMMARY -->
+      <div class="glass-card panel">
+        <div class="panel-head">
+          <h2 class="set-h2"><svg class="g-ico ico-emerald" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.4" r="3.6" fill="currentColor" fill-opacity="0.18"/><path d="M5.2 19.6c1.2-3.4 4.1-5.1 6.8-5.1s5.6 1.7 6.8 5.1" fill="currentColor" fill-opacity="0.12"/></svg><span>Player Profile</span></h2>
+          <span class="pill-tag" id="setOvrPill">OVR -- · FWD</span>
+        </div>
+        <div class="set-grid">
+          <label class="set-field full">
+            <span>Player Name</span>
+            <input id="setProfName" maxlength="30" placeholder="e.g. Gaurav">
+          </label>
+          <label class="set-field">
+            <span>Jersey #</span>
+            <input id="setProfJersey" type="number" min="0" max="99" inputmode="numeric" placeholder="10">
+          </label>
+          <label class="set-field">
+            <span>Default Position</span>
+            <select id="setProfPos">
+              <option value="FWD">Forward (FWD)</option>
+              <option value="MID">Midfielder (MID)</option>
+              <option value="DEF">Defender (DEF)</option>
+              <option value="GK">Goalkeeper (GK)</option>
+            </select>
+          </label>
+          <label class="set-field">
+            <span>Playing Role / Position</span>
+            <input id="setProfIdol" maxlength="30" placeholder="e.g. Striker / LW / CAM / CB">
+          </label>
+          <label class="set-field">
+            <span>Preferred Foot</span>
+            <select id="setProfFoot">
+              <option value="Right">Right Foot</option>
+              <option value="Left">Left Foot</option>
+              <option value="Both">Both Feet</option>
+            </select>
+          </label>
+          <label class="set-field full">
+            <span>Club / Local Squad</span>
+            <input id="setProfClub" maxlength="36" placeholder="e.g. Katni Strikers FC">
+          </label>
+        </div>
+        <div class="set-btn-row">
+          <button type="button" class="psave" id="setProfSaveBtn">Save Profile</button>
+          <label class="pcancel set-photo-lbl">
+            Upload Photo
+            <input type="file" id="setPhotoInput" accept="image/*" hidden>
+          </label>
+        </div>
+      </div>
+
+      <!-- 2. APPEARANCE & EXPERIENCE (DARK MODE HERE) -->
+      <div class="glass-card panel">
+        <div class="panel-head">
+          <h2 class="set-h2"><svg class="g-ico ico-violet" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.4a2.4 2.4 0 0 0 1.7-4.1 2.2 2.2 0 0 1 1.6-3.7H18a3 3 0 0 0 3-3A7.2 7.2 0 0 0 12 3z" fill="currentColor" fill-opacity="0.16"/><circle cx="8.5" cy="10.2" r="1"/><circle cx="12" cy="8.2" r="1"/><circle cx="15.5" cy="10.2" r="1"/></svg><span>Appearance &amp; Theme</span></h2>
+          <span class="pill-tag" id="setThemeBadge">Light Aurora</span>
+        </div>
+        <div class="theme-seg" role="group" aria-label="App theme">
+          <button type="button" class="theme-opt active" id="themeLightBtn" data-theme-choice="light"><svg class="g-ico ico-amber" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor" fill-opacity="0.2"/><path d="M12 2.8v2.1M12 19.1v2.1M4.9 4.9l1.5 1.5M17.6 17.6l1.5 1.5M2.8 12h2.1M19.1 12h2.1M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg><span>Light Aurora</span></button>
+          <button type="button" class="theme-opt" id="themeDarkBtn" data-theme-choice="dark"><svg class="g-ico ico-indigo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="currentColor" fill-opacity="0.16"/></svg><span>Dark Aurora</span></button>
+        </div>
+        <div class="set-toggle-list">
+          <div class="set-toggle-row">
+            <div>
+              <strong>Smooth Animations</strong>
+              <p class="sub m0">Spring cards, aurora glow &amp; hover motion</p>
+            </div>
+            <button type="button" class="switch-btn on" id="animToggleBtn" aria-pressed="true">ON</button>
+          </div>
+          <div class="set-toggle-row">
+            <div>
+              <strong>Goal &amp; Quest Confetti</strong>
+              <p class="sub m0">Celebration burst on match log &amp; unlocks</p>
+            </div>
+            <button type="button" class="switch-btn on" id="confettiToggleBtn" aria-pressed="true">ON</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. DATA, BACKUP & STORAGE -->
+      <div class="glass-card panel">
+        <div class="panel-head">
+          <h2 class="set-h2"><svg class="g-ico ico-sky" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6.2" rx="7.2" ry="3" fill="currentColor" fill-opacity="0.18"/><path d="M4.8 6.2v11.6c0 1.7 3.2 3 7.2 3s7.2-1.3 7.2-3V6.2M4.8 12c0 1.7 3.2 3 7.2 3s7.2-1.3 7.2-3"/></svg><span>Data &amp; Backup</span></h2>
+          <span class="pill-tag" id="setStorageInfo">0 matches</span>
+        </div>
+        <p class="sub">Apne saare matches, training, recovery, profile aur rooms ka JSON backup save ya restore karo.</p>
+        <div class="modal-actions">
+          <button type="button" class="psave full-w" id="exportJsonBtn">Export Backup (.json)</button>
+          <label class="file-btn">
+            Import Backup (.json)
+            <input type="file" id="importJsonInput" accept="application/json,.json" hidden>
+          </label>
+          <button type="button" class="pcancel full-w" id="loadDemoBtn">Load Sample Matches &amp; Drills</button>
+        </div>
+        <div class="reset" id="reset">
+          <button type="button" id="rs">Reset all stats</button>
+        </div>
+      </div>
+
+      <!-- 4. ABOUT APP -->
+      <div class="glass-card panel set-about">
+        <div class="set-about-row">
+          <span class="brand-logo-11" aria-hidden="true">
+            <svg viewBox="0 0 512 512" width="38" height="38">
+              <rect width="512" height="512" rx="128" fill="url(#gv11bg)"/>
+              <rect x="46" y="46" width="420" height="420" rx="102" fill="rgba(255,255,255,0.72)" stroke="rgba(255,255,255,0.92)" stroke-width="8"/>
+              <path d="M128 308 C140 245, 178 214, 212 206 L246 244 C284 252, 344 256, 386 286 C398 296, 396 322, 372 326 L142 326 C128 326, 124 318, 128 308 Z" fill="url(#gv11boot)"/>
+              <path d="M142 326 L372 326 L366 346 L146 346 Z" fill="url(#gv11gold)"/>
+              <path d="M352 132 L364 164 L396 176 L364 188 L352 220 L340 188 L308 176 L340 164 Z" fill="url(#gv11gold)"/>
+            </svg>
+          </span>
+          <div>
+            <strong class="set-about-title">Goal Verse · Aurora Glass</strong>
+            <p class="sub m0">v3.5 · 100% Offline Football Stats Tracker</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SIGNATURE #13 DETACHED GLASS PILL NAV + FLOATING "+" LOG FAB -->
+  <div class="aurora-dock">
+    <nav class="bottom-nav" id="bottomNav" aria-label="Main navigation">
+      <button type="button" data-nav="stats" aria-current="page"><svg class="nav-ico ico-emerald" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.8" height="6.8" rx="2.4" fill="currentColor" fill-opacity="0.18"/><rect x="13.2" y="4" width="6.8" height="6.8" rx="2.4" fill="currentColor" fill-opacity="0.12"/><rect x="4" y="13.2" width="6.8" height="6.8" rx="2.4" fill="currentColor" fill-opacity="0.12"/><rect x="13.2" y="13.2" width="6.8" height="6.8" rx="2.4" fill="currentColor" fill-opacity="0.18"/></svg><span>Home</span></button>
+      <button type="button" data-nav="train"><svg class="nav-ico ico-sky" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.2 2.8L5.4 13.1h5.8l-.8 8.1 8.2-10.3h-5.8l.4-8.1z" fill="currentColor" fill-opacity="0.18"/></svg><span>Train</span></button>
+      <button type="button" data-nav="card"><svg class="nav-ico ico-gold" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="4" fill="currentColor" fill-opacity="0.16"/><circle cx="9.2" cy="11.2" r="2" fill="none"/><path d="M13.8 10.2h3.4M13.8 13.6h2.4"/></svg><span>Card</span></button>
+      <button type="button" data-nav="coach"><svg class="nav-ico ico-violet" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2c.6 4.7 4.1 8.2 8.8 8.8-4.7.6-8.2 4.1-8.8 8.8-.6-4.7-4.1-8.2-8.8-8.8 4.7-.6 8.2-4.1 8.8-8.8z" fill="currentColor" fill-opacity="0.18"/></svg><span>Coach</span></button>
+      <button type="button" data-nav="rooms"><svg class="nav-ico ico-rose" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 4.5h9v5.2a4.5 4.5 0 0 1-9 0V4.5z" fill="currentColor" fill-opacity="0.18"/><path d="M7.5 6.5H4.8a2.5 2.5 0 0 0 2.7 4.4M16.5 6.5h2.7a2.5 2.5 0 0 1-2.7 4.4M12 14.2v4.3M8.8 18.5h6.4"/></svg><span>Rooms</span></button>
+      <button type="button" data-nav="settings"><svg class="nav-ico ico-sky" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l7.6 4.4v9.8L12 21.3l-7.6-4.4V7.1L12 2.7z" fill="currentColor" fill-opacity="0.16"/><circle cx="12" cy="12" r="3.2" fill="none"/></svg><span>Settings</span></button>
+    </nav>
+    <button type="button" class="fab-log" id="fabLogBtn" data-nav="log" aria-label="Log Match" title="Log Match &amp; History"><svg class="fab-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

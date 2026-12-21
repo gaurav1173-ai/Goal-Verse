@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:translateX="76.8"
+        android:translateY="76.8"
+        android:scaleX="0.7"
+        android:scaleY="0.7">
+        <!-- Frosted glass inner tile -->
+        <path
+            android:fillColor="#B8FFFFFF"
+            android:strokeColor="#E8FFFFFF"
+            android:strokeWidth="8"
+            android:pathData="M148,52 H364 A96,96 0 0 1 460,148 V364 A96,96 0 0 1 364,460 H148 A96,96 0 0 1 52,364 V148 A96,96 0 0 1 148,52 Z" />
+        <!-- Emerald football cleat -->
+        <path
+            android:fillColor="#059669"
+            android:pathData="M128,308 C140,245 178,214 212,206 L246,244 C284,252 344,256 386,286 C398,296 396,322 372,326 L142,326 C128,326 124,318 128,308 Z" />
+        <!-- Champagne gold soleplate -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M142,326 L372,326 L366,346 L146,346 Z" />
+        <!-- Studs -->
+        <path android:fillColor="#0F172A" android:pathData="M164,346 H180 V366 H164 Z" />
+        <path android:fillColor="#0F172A" android:pathData="M214,346 H230 V366 H214 Z" />
+        <path android:fillColor="#0F172A" android:pathData="M292,346 H308 V366 H292 Z" />
+        <path android:fillColor="#0F172A" android:pathData="M336,346 H352 V366 H336 Z" />
+        <!-- Gold lace accents -->
+        <path
+            android:strokeColor="#FDE68A"
+            android:strokeWidth="10"
+            android:strokeLineCap="round"
+            android:pathData="M226,244 L268,254 M246,260 L292,270" />
+        <!-- 4-point champagne gold spark star -->
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M352,132 L364,164 L396,176 L364,188 L352,220 L340,188 L308,176 L340,164 Z" />
+        <!-- Mint aurora dot -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M294,133 A11,11 0 1 1 293.9,133 Z" />
+    </group>
+</vector>

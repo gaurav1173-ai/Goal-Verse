@@ -1,0 +1,10 @@
+{
+  "name": "GOAL VERSE — Pro Football Stats",
+  "short_name": "GOAL VERSE",
+  "description": "Aurora Glassmorphism personal football stats tracker, ratings, Skill Radar, Training, Fitness Recovery, ID Card, AI Coach, and Room Leaderboards.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#F4F7FB",
+  "orientation": "portrait"
+}
